@@ -87,9 +87,14 @@
     "https://habr.com/ru/articles/1113808/",
     "https://habr.com/ru/articles/1113804/",
     "https://habr.com/ru/articles/1113788/",
-    "https://habr.com/ru/articles/1113778/"
+    "https://habr.com/ru/articles/1113778/",
+    "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "https://habr.com/ru/companies/beeline_tech/articles/1113946/",
+    "https://habr.com/ru/companies/ruvds/articles/1112868/"
   ],
-  "week_news": [],
+  "week_news": [
+    "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии"
+  ],
   "recent_topics": [
     "Промт «Сократический учитель»: нейросеть не даёт готовый ответ, а ведёт тебя воп",
     "Почему нейросеть уверенно выдумывает ссылки и источники — и как это быстро ловит",
