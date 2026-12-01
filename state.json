@@ -91,11 +91,14 @@
     "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
     "https://habr.com/ru/companies/beeline_tech/articles/1113946/",
     "https://habr.com/ru/companies/ruvds/articles/1112868/",
-    "https://habr.com/ru/companies/otus/articles/1110884/"
+    "https://habr.com/ru/companies/otus/articles/1110884/",
+    "https://habr.com/ru/companies/otus/articles/1101918/",
+    "https://habr.com/ru/companies/ru_mts/articles/1111794/"
   ],
   "week_news": [
     "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
-    "[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD"
+    "[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD",
+    "Фрейд для ИИ, или Зачем ИИ-агенту свое Оно"
   ],
   "recent_topics": [
     "Разобрать выписку по карте и найти, куда утекают деньги каждый месяц",
