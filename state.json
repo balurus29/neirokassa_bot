@@ -90,10 +90,12 @@
     "https://habr.com/ru/articles/1113778/",
     "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
     "https://habr.com/ru/companies/beeline_tech/articles/1113946/",
-    "https://habr.com/ru/companies/ruvds/articles/1112868/"
+    "https://habr.com/ru/companies/ruvds/articles/1112868/",
+    "https://habr.com/ru/companies/otus/articles/1110884/"
   ],
   "week_news": [
-    "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии"
+    "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
+    "[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD"
   ],
   "recent_topics": [
     "Почему нейросеть уверенно выдумывает ссылки и источники — и как это быстро ловит",
