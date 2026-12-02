@@ -99,12 +99,14 @@
     "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
     "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
     "https://habr.com/ru/articles/1114764/",
-    "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+    "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "https://habr.com/ru/articles/1113848/"
   ],
   "week_news": [
     "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
     "[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD",
-    "Фрейд для ИИ, или Зачем ИИ-агенту свое Оно"
+    "Фрейд для ИИ, или Зачем ИИ-агенту свое Оно",
+    "[Перевод] 45 навыков для Claude Code: пишем SQL, анализируем данные и строим графики"
   ],
   "recent_topics": [
     "Как заставить нейросеть отвечать без воды: формат «3 пункта + 1 пример» прямо в ",
