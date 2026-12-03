@@ -100,7 +100,13 @@
     "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
     "https://habr.com/ru/articles/1114764/",
     "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "https://habr.com/ru/articles/1113848/"
+    "https://habr.com/ru/articles/1113848/",
+    "https://habr.com/ru/articles/1115312/",
+    "https://habr.com/ru/articles/1115300/",
+    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "https://habr.com/ru/companies/aenix/articles/1115298/",
+    "https://habr.com/ru/articles/1113826/",
+    "https://habr.com/ru/articles/1115286/"
   ],
   "week_news": [
     "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
@@ -109,7 +115,6 @@
     "[Перевод] 45 навыков для Claude Code: пишем SQL, анализируем данные и строим графики"
   ],
   "recent_topics": [
-    "написать текст или письмо",
     "Промт для разбора договора: риски, штрафы, сроки и подводные камни простыми слов",
     "Составить план ремонта комнаты: очерёдность работ, список материалов и примерная",
     "Нейросеть ошибается в арифметике и подсчёте букв: откуда баг и как обойти",
@@ -138,7 +143,8 @@
     "Нейросеть «забывает» начало длинного разговора — почему и как с этим жить",
     "«Проверь текст на ошибки и покажи только исправления» — экономит время на вычитк",
     "Разобраться в квитанции ЖКХ и понять, за что именно начислены деньги",
-    "Перевод и локализация текстов с обязательной ручной вычиткой"
+    "Перевод и локализация текстов с обязательной ручной вычиткой",
+    "«Составь чек-лист из этого текста» — инструкция превращается в список дел"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -148,6 +154,6 @@
     "task": 5,
     "lifehack": 6,
     "top": 2,
-    "quick": 7
+    "quick": 8
   }
 }
