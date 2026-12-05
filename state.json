@@ -124,13 +124,19 @@
     "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "https://habr.com/ru/articles/1115950/",
     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "https://habr.com/ru/companies/vktech/articles/1115874/"
+    "https://habr.com/ru/companies/vktech/articles/1115874/",
+    "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "https://habr.com/ru/articles/1116154/",
+    "https://habr.com/ru/articles/1116152/",
+    "https://habr.com/ru/articles/1116122/"
   ],
   "week_news": [
     "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
     "[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD",
     "Фрейд для ИИ, или Зачем ИИ-агенту свое Оно",
-    "[Перевод] 45 навыков для Claude Code: пишем SQL, анализируем данные и строим графики"
+    "[Перевод] 45 навыков для Claude Code: пишем SQL, анализируем данные и строим графики",
+    "Почему ИИ-генераторы ломаются на фразе «поверни объект на 45°» и как собрать честные 360° из одной плоской картинки"
   ],
   "recent_topics": [
     "Промт «адвокат дьявола»: нейросеть беспощадно проверяет твою бизнес-идею",
