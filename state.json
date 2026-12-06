@@ -141,7 +141,13 @@
     "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
     "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "https://habr.com/ru/articles/1116378/"
+    "https://habr.com/ru/articles/1116378/",
+    "https://habr.com/ru/articles/1116554/",
+    "https://habr.com/ru/articles/1116548/",
+    "https://habr.com/ru/articles/1116520/",
+    "https://habr.com/ru/articles/1116500/",
+    "https://habr.com/ru/articles/1116478/",
+    "https://habr.com/ru/companies/profi_ru/articles/1116466/"
   ],
   "week_news": [
     "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
@@ -149,7 +155,8 @@
     "Фрейд для ИИ, или Зачем ИИ-агенту свое Оно",
     "[Перевод] 45 навыков для Claude Code: пишем SQL, анализируем данные и строим графики",
     "Почему ИИ-генераторы ломаются на фразе «поверни объект на 45°» и как собрать честные 360° из одной плоской картинки",
-    "Облачная модель планирует, локальная Qwen пишет: 91% меньше облачных токенов и лучше проверенный код"
+    "Облачная модель планирует, локальная Qwen пишет: 91% меньше облачных токенов и лучше проверенный код",
+    "Хороший, плохой, злой Терминатор — кто и как заставляет нейросеть выполнять скрытые инструкции"
   ],
   "recent_topics": [
     "Написать сложную формулу для Excel или Google Таблиц, которую не можешь сформули",
