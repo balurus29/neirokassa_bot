@@ -135,7 +135,13 @@
     "https://habr.com/ru/articles/1116306/",
     "https://habr.com/ru/articles/1116290/",
     "https://habr.com/ru/articles/1116262/",
-    "https://habr.com/ru/articles/1116260/"
+    "https://habr.com/ru/articles/1116260/",
+    "https://habr.com/ru/articles/1116438/",
+    "https://habr.com/ru/articles/1116410/",
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "https://habr.com/ru/articles/1116378/"
   ],
   "week_news": [
     "[Перевод] Обучаем нейросеть сжимать миллиард байт Википедии",
@@ -146,7 +152,6 @@
     "Облачная модель планирует, локальная Qwen пишет: 91% меньше облачных токенов и лучше проверенный код"
   ],
   "recent_topics": [
-    "Кривые надписи на сгенерированных картинках: почему так и что делать",
     "Попроси «ответь как таблица: вариант, плюсы, минусы» — сравнение за секунду",
     "Написать сложную формулу для Excel или Google Таблиц, которую не можешь сформули",
     "Обработка и улучшение фото товаров для небольших магазинов",
@@ -175,7 +180,8 @@
     "Промт-интервьюер: репетиция собеседования с разбором ответов",
     "«Сделай из этих заметок план на завтра по часам»",
     "Спланировать поездку на выходные: маршрут, бюджет, запасной план на случай плохо",
-    "Нейросеть соглашается с любой твоей ошибкой: как получить честную критику"
+    "Нейросеть соглашается с любой твоей ошибкой: как получить честную критику",
+    "«Переведи и сохрани тон: деловой» — перевод без машинного звучания"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -185,6 +191,6 @@
     "task": 6,
     "lifehack": 7,
     "top": 3,
-    "quick": 11
+    "quick": 12
   }
 }
