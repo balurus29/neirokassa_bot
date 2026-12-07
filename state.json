@@ -147,9 +147,12 @@
     "https://habr.com/ru/articles/1116520/",
     "https://habr.com/ru/articles/1116500/",
     "https://habr.com/ru/articles/1116478/",
-    "https://habr.com/ru/companies/profi_ru/articles/1116466/"
+    "https://habr.com/ru/companies/profi_ru/articles/1116466/",
+    "https://habr.com/ru/articles/1116708/"
   ],
-  "week_news": [],
+  "week_news": [
+    "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера"
+  ],
   "recent_topics": [
     "Написать сложную формулу для Excel или Google Таблиц, которую не можешь сформули",
     "Обработка и улучшение фото товаров для небольших магазинов",
