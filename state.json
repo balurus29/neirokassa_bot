@@ -154,13 +154,18 @@
     "https://habr.com/ru/articles/1116944/",
     "https://habr.com/ru/companies/shtab/articles/1116940/",
     "https://habr.com/ru/companies/just_ai/articles/1116896/",
-    "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+    "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "https://habr.com/ru/articles/1117176/",
+    "https://habr.com/ru/articles/1117156/",
+    "https://habr.com/ru/articles/1117150/",
+    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "https://habr.com/ru/articles/1117116/"
   ],
   "week_news": [
     "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера"
   ],
   "recent_topics": [
-    "Голос + нейросеть: надиктуй мысли в дороге, а дома получи из них готовый план ил",
     "сделать картинку для поста",
     "Напиши «сократи вдвое, сохрани смысл» — и любой текст станет читабельнее",
     "Промт для холодного письма клиенту, которое не выглядит как спам",
@@ -189,7 +194,8 @@
     "Пусть нейросеть сначала задаст тебе вопросы — и только потом отвечает: точность ",
     "Формула запроса «роль + задача + формат + ограничения» на живом примере до и пос",
     "«Какие вопросы мне задать на встрече по этой теме?» — подготовка за минуту",
-    "Чат-боты для малого бизнеса на конструкторах: запись клиентов, ответы на вопросы"
+    "Чат-боты для малого бизнеса на конструкторах: запись клиентов, ответы на вопросы",
+    "«Сформулируй это одной фразой для руководителя» — краткое резюме"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -199,6 +205,6 @@
     "task": 6,
     "lifehack": 9,
     "top": 3,
-    "quick": 13
+    "quick": 14
   }
 }
