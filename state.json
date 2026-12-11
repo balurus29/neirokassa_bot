@@ -176,7 +176,13 @@
     "https://habr.com/ru/articles/1118696/",
     "https://habr.com/ru/articles/1118688/",
     "https://habr.com/ru/articles/1118680/",
-    "https://habr.com/ru/articles/1118172/"
+    "https://habr.com/ru/articles/1118172/",
+    "https://habr.com/ru/companies/piter/articles/1118972/",
+    "https://habr.com/ru/companies/ruvds/articles/1117582/",
+    "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "https://habr.com/ru/articles/1118968/",
+    "https://habr.com/ru/companies/ru_mts/articles/1118786/",
+    "https://habr.com/ru/articles/1118924/"
   ],
   "week_news": [
     "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера",
@@ -185,7 +191,8 @@
     "Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире",
     "Представлен локальный спортивный ИИ-тренер Kinetic AI",
     "Начали делать Text2SQL, закончили ИИ-агентом-аналитиком",
-    "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ"
+    "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ",
+    "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте"
   ],
   "recent_topics": [
     "Попроси «дай 10 вариантов заголовка» и выбери лучший",
