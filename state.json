@@ -170,7 +170,13 @@
     "https://habr.com/ru/articles/1117988/",
     "https://habr.com/ru/articles/1117984/",
     "https://habr.com/ru/articles/1118188/",
-    "https://habr.com/ru/companies/alfa/articles/1117868/"
+    "https://habr.com/ru/companies/alfa/articles/1117868/",
+    "https://habr.com/ru/articles/1118714/",
+    "https://habr.com/ru/articles/1113508/",
+    "https://habr.com/ru/articles/1118696/",
+    "https://habr.com/ru/articles/1118688/",
+    "https://habr.com/ru/articles/1118680/",
+    "https://habr.com/ru/articles/1118172/"
   ],
   "week_news": [
     "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера",
@@ -178,7 +184,8 @@
     "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
     "Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире",
     "Представлен локальный спортивный ИИ-тренер Kinetic AI",
-    "Начали делать Text2SQL, закончили ИИ-агентом-аналитиком"
+    "Начали делать Text2SQL, закончили ИИ-агентом-аналитиком",
+    "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ"
   ],
   "recent_topics": [
     "«Перепиши вежливо, но твёрдо» — спасает в спорной переписке",
