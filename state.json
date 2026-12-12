@@ -182,7 +182,10 @@
     "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
     "https://habr.com/ru/articles/1118968/",
     "https://habr.com/ru/companies/ru_mts/articles/1118786/",
-    "https://habr.com/ru/articles/1118924/"
+    "https://habr.com/ru/articles/1118924/",
+    "https://habr.com/ru/articles/1119058/",
+    "https://habr.com/ru/articles/1119148/",
+    "https://habr.com/ru/articles/1119144/"
   ],
   "week_news": [
     "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера",
@@ -192,7 +195,8 @@
     "Представлен локальный спортивный ИИ-тренер Kinetic AI",
     "Начали делать Text2SQL, закончили ИИ-агентом-аналитиком",
     "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ",
-    "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте"
+    "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
+    "web-search-mcp на основе DeepSeek Search API"
   ],
   "recent_topics": [
     "Не «переведи», а «адаптируй для носителя языка»: перевод, который не звучит как ",
