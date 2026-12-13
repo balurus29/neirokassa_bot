@@ -191,7 +191,9 @@
     "https://habr.com/ru/articles/1119232/",
     "https://habr.com/ru/articles/1119222/",
     "https://habr.com/ru/articles/1119228/",
-    "https://habr.com/ru/articles/1119218/"
+    "https://habr.com/ru/articles/1119218/",
+    "https://habr.com/ru/articles/1119382/",
+    "https://habr.com/ru/articles/1119336/"
   ],
   "week_news": [
     "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера",
@@ -202,7 +204,8 @@
     "Начали делать Text2SQL, закончили ИИ-агентом-аналитиком",
     "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ",
     "Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте",
-    "web-search-mcp на основе DeepSeek Search API"
+    "web-search-mcp на основе DeepSeek Search API",
+    "Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM‑агенте и локальном CPU‑only TTS"
   ],
   "recent_topics": [
     "Промт для меню на неделю и списка покупок под заданный бюджет",
