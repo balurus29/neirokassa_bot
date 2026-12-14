@@ -200,9 +200,13 @@
     "https://habr.com/ru/articles/1116432/",
     "https://habr.com/ru/articles/1119624/",
     "https://habr.com/ru/articles/1119620/",
-    "https://habr.com/ru/companies/aenix/articles/1119614/"
+    "https://habr.com/ru/companies/aenix/articles/1119614/",
+    "https://habr.com/ru/companies/ru_mts/articles/1112342/",
+    "https://habr.com/ru/articles/1119888/"
   ],
-  "week_news": [],
+  "week_news": [
+    "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды"
+  ],
   "recent_topics": [
     "Разобраться в квитанции ЖКХ и понять, за что именно начислены деньги",
     "Перевод и локализация текстов с обязательной ручной вычиткой",
