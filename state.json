@@ -208,10 +208,17 @@
     "https://habr.com/ru/articles/1120144/",
     "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
     "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "https://openai.com/index/norad-tracks-santa-2026"
+    "https://openai.com/index/norad-tracks-santa-2026",
+    "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "https://habr.com/ru/companies/ru_mts/articles/1114218/",
+    "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "https://habr.com/ru/articles/1118176/"
   ],
   "week_news": [
-    "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды"
+    "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
+    "Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 2"
   ],
   "recent_topics": [
     "Скриншот вместо описания: как разбирать ошибки на экране, графики и квитанции по",
