@@ -202,13 +202,18 @@
     "https://habr.com/ru/articles/1119620/",
     "https://habr.com/ru/companies/aenix/articles/1119614/",
     "https://habr.com/ru/companies/ru_mts/articles/1112342/",
-    "https://habr.com/ru/articles/1119888/"
+    "https://habr.com/ru/articles/1119888/",
+    "https://habr.com/ru/companies/ispsystem/articles/1120150/",
+    "https://habr.com/ru/articles/1120148/",
+    "https://habr.com/ru/articles/1120144/",
+    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "https://openai.com/index/norad-tracks-santa-2026"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды"
   ],
   "recent_topics": [
-    "Перевод и локализация текстов с обязательной ручной вычиткой",
     "«Составь чек-лист из этого текста» — инструкция превращается в список дел",
     "Скриншот вместо описания: как разбирать ошибки на экране, графики и квитанции по",
     "«Представь, что ты мой клиент: что тебе непонятно в этом предложении?»",
@@ -237,7 +242,8 @@
     "Конспект длинного видео или лекции: расшифровка + нейросеть = главное за 5 минут",
     "«Придумай 5 тем для поста по моей нише» — конец творческому ступору",
     "Один запрос — три версии: просим варианты в разном тоне и выбираем лучший",
-    "Статьи для сайтов с ручной проверкой фактов"
+    "Статьи для сайтов с ручной проверкой фактов",
+    "«Объясни ошибку на скриншоте и как её исправить»"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -247,6 +253,6 @@
     "task": 8,
     "lifehack": 12,
     "top": 4,
-    "quick": 16
+    "quick": 17
   }
 }
