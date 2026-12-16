@@ -214,11 +214,14 @@
     "https://habr.com/ru/companies/ru_mts/articles/1114218/",
     "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
     "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-    "https://habr.com/ru/articles/1118176/"
+    "https://habr.com/ru/articles/1118176/",
+    "https://habr.com/ru/articles/1120628/",
+    "https://habr.com/ru/articles/1120618/"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
-    "Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 2"
+    "Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 2",
+    "CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости"
   ],
   "recent_topics": [
     "«Представь, что ты мой клиент: что тебе непонятно в этом предложении?»",
