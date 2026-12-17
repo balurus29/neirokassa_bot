@@ -216,7 +216,13 @@
     "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
     "https://habr.com/ru/articles/1118176/",
     "https://habr.com/ru/articles/1120628/",
-    "https://habr.com/ru/articles/1120618/"
+    "https://habr.com/ru/articles/1120618/",
+    "https://habr.com/ru/articles/1120992/",
+    "https://habr.com/ru/articles/1119216/",
+    "https://habr.com/ru/articles/1120990/",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "https://habr.com/ru/articles/1121020/",
+    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
@@ -224,7 +230,6 @@
     "CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости"
   ],
   "recent_topics": [
-    "«Найди в этом тексте канцелярит и замени живыми словами»",
     "Промт-интервьюер: репетиция собеседования с разбором ответов",
     "«Сделай из этих заметок план на завтра по часам»",
     "Спланировать поездку на выходные: маршрут, бюджет, запасной план на случай плохо",
@@ -253,7 +258,8 @@
     "Промт «объясни дважды»: сначала как ребёнку, потом как специалисту",
     "Перевод идиом и шуток: где нейросети до сих пор проваливаются",
     "Автоматизировать рутину в таблицах без знания программирования: макрос по описан",
-    "Оформление резюме и сопроводительных писем для соискателей"
+    "Оформление резюме и сопроводительных писем для соискателей",
+    "«Сделай ответ в 3 пунктах, без вступления» — никакой воды"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -263,6 +269,6 @@
     "task": 9,
     "lifehack": 12,
     "top": 4,
-    "quick": 17
+    "quick": 18
   }
 }
