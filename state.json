@@ -222,7 +222,13 @@
     "https://habr.com/ru/articles/1120990/",
     "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "https://habr.com/ru/articles/1121020/",
-    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "https://habr.com/ru/companies/bothub/articles/1121458/",
+    "https://habr.com/ru/companies/haulmont/articles/1120166/",
+    "https://habr.com/ru/articles/1121470/",
+    "https://habr.com/ru/companies/selectel/articles/1121308/",
+    "https://habr.com/ru/articles/1121462/"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
@@ -230,7 +236,6 @@
     "CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости"
   ],
   "recent_topics": [
-    "«Сделай из этих заметок план на завтра по часам»",
     "Спланировать поездку на выходные: маршрут, бюджет, запасной план на случай плохо",
     "Нейросеть соглашается с любой твоей ошибкой: как получить честную критику",
     "«Переведи и сохрани тон: деловой» — перевод без машинного звучания",
@@ -259,7 +264,8 @@
     "Автоматизировать рутину в таблицах без знания программирования: макрос по описан",
     "Оформление резюме и сопроводительных писем для соискателей",
     "«Сделай ответ в 3 пунктах, без вступления» — никакой воды",
-    "Как продолжить оборванный ответ и не потерять нить: слово «продолжи» и уточнение"
+    "Как продолжить оборванный ответ и не потерять нить: слово «продолжи» и уточнение",
+    "«Составь письмо-напоминание о неоплаченном счёте без агрессии»"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -269,6 +275,6 @@
     "task": 9,
     "lifehack": 13,
     "top": 4,
-    "quick": 18
+    "quick": 19
   }
 }
