@@ -229,13 +229,16 @@
     "https://habr.com/ru/articles/1121470/",
     "https://habr.com/ru/companies/selectel/articles/1121308/",
     "https://habr.com/ru/articles/1121462/",
-    "https://habr.com/ru/articles/1121730/"
+    "https://habr.com/ru/articles/1121730/",
+    "https://habr.com/ru/companies/infostart/articles/1122054/",
+    "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
     "Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 2",
     "CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости",
-    "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению"
+    "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению",
+    "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
   ],
   "recent_topics": [
     "«Переведи и сохрани тон: деловой» — перевод без машинного звучания",
