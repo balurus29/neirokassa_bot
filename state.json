@@ -234,7 +234,13 @@
     "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
     "https://habr.com/ru/articles/1122040/",
     "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "https://habr.com/ru/articles/1122370/",
+    "https://habr.com/ru/companies/otus/articles/1116068/",
+    "https://habr.com/ru/articles/1122154/",
+    "https://habr.com/ru/articles/1122336/",
+    "https://habr.com/ru/articles/1122334/",
+    "https://habr.com/ru/articles/1122322/"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
@@ -245,7 +251,6 @@
     "ChatGPT’s Skydive voice control is now on Windows"
   ],
   "recent_topics": [
-    "Формула запроса «роль + задача + формат + ограничения» на живом примере до и пос",
     "«Какие вопросы мне задать на встрече по этой теме?» — подготовка за минуту",
     "Чат-боты для малого бизнеса на конструкторах: запись клиентов, ответы на вопросы",
     "«Сформулируй это одной фразой для руководителя» — краткое резюме",
@@ -274,7 +279,8 @@
     "учёбу и самообразование",
     "Промт «20 идей и 3 лучших»: генерация контент-идей с отбором по критериям",
     "Собрать презентацию за вечер: структура, тексты слайдов, идеи для картинок",
-    "Слишком длинные ответы на простой вопрос: как прекратить «лекции»"
+    "Слишком длинные ответы на простой вопрос: как прекратить «лекции»",
+    "«Распиши задачу на шаги по 15 минут» — так легче начать"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -284,6 +290,6 @@
     "task": 10,
     "lifehack": 13,
     "top": 5,
-    "quick": 19
+    "quick": 20
   }
 }
