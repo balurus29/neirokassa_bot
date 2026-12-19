@@ -231,14 +231,18 @@
     "https://habr.com/ru/articles/1121462/",
     "https://habr.com/ru/articles/1121730/",
     "https://habr.com/ru/companies/infostart/articles/1122054/",
-    "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "https://habr.com/ru/articles/1122040/",
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
     "Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 2",
     "CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости",
     "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению",
-    "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+    "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "ChatGPT’s Skydive voice control is now on Windows"
   ],
   "recent_topics": [
     "Пусть нейросеть сначала задаст тебе вопросы — и только потом отвечает: точность ",
