@@ -242,7 +242,8 @@
     "https://habr.com/ru/articles/1122334/",
     "https://habr.com/ru/articles/1122322/",
     "https://habr.com/ru/articles/1122516/",
-    "https://habr.com/ru/articles/1122532/"
+    "https://habr.com/ru/articles/1122532/",
+    "https://habr.com/ru/articles/1122616/"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
@@ -251,7 +252,8 @@
     "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению",
     "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
     "ChatGPT’s Skydive voice control is now on Windows",
-    "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090"
+    "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
+    "Как не объяснять ИИ-агенту задачу заново"
   ],
   "recent_topics": [
     "Чат-боты для малого бизнеса на конструкторах: запись клиентов, ответы на вопросы",
