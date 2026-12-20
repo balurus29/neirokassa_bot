@@ -240,7 +240,9 @@
     "https://habr.com/ru/articles/1122154/",
     "https://habr.com/ru/articles/1122336/",
     "https://habr.com/ru/articles/1122334/",
-    "https://habr.com/ru/articles/1122322/"
+    "https://habr.com/ru/articles/1122322/",
+    "https://habr.com/ru/articles/1122516/",
+    "https://habr.com/ru/articles/1122532/"
   ],
   "week_news": [
     "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
@@ -248,7 +250,8 @@
     "CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости",
     "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению",
     "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "ChatGPT’s Skydive voice control is now on Windows"
+    "ChatGPT’s Skydive voice control is now on Windows",
+    "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090"
   ],
   "recent_topics": [
     "«Какие вопросы мне задать на встрече по этой теме?» — подготовка за минуту",
