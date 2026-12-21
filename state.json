@@ -243,11 +243,16 @@
     "https://habr.com/ru/articles/1122322/",
     "https://habr.com/ru/articles/1122516/",
     "https://habr.com/ru/articles/1122532/",
-    "https://habr.com/ru/articles/1122616/"
+    "https://habr.com/ru/articles/1122616/",
+    "https://habr.com/ru/articles/1122824/",
+    "https://habr.com/ru/articles/1122816/",
+    "https://habr.com/ru/articles/1122716/",
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
   ],
   "week_news": [],
   "recent_topics": [
-    "Чат-боты для малого бизнеса на конструкторах: запись клиентов, ответы на вопросы",
     "«Сформулируй это одной фразой для руководителя» — краткое резюме",
     "Промт, который превращает хаотичные заметки в аккуратный структурированный докум",
     "Нейросеть не знает свежих новостей и цен: почему и как не попасться",
@@ -276,7 +281,8 @@
     "Собрать презентацию за вечер: структура, тексты слайдов, идеи для картинок",
     "Слишком длинные ответы на простой вопрос: как прекратить «лекции»",
     "«Распиши задачу на шаги по 15 минут» — так легче начать",
-    "Нейросеть как тренажёр: репетиция сложного разговора с начальником или клиентом"
+    "Нейросеть как тренажёр: репетиция сложного разговора с начальником или клиентом",
+    "Добавь в конец запроса «задай мне 3 уточняющих вопроса» — ответ станет точнее"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -286,6 +292,6 @@
     "task": 10,
     "lifehack": 14,
     "top": 5,
-    "quick": 20
+    "quick": 21
   }
 }
