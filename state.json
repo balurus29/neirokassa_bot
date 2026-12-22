@@ -255,9 +255,15 @@
     "https://habr.com/ru/articles/1123096/",
     "https://habr.com/ru/companies/yadro/articles/1120852/",
     "https://habr.com/ru/articles/1120154/",
-    "https://habr.com/ru/companies/bothub/articles/1123076/"
+    "https://habr.com/ru/companies/bothub/articles/1123076/",
+    "https://habr.com/ru/articles/1123362/",
+    "https://habr.com/ru/articles/1123360/",
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
   ],
-  "week_news": [],
+  "week_news": [
+    "OpenAI is loosening restrictions on its models for cybersecurity pros"
+  ],
   "recent_topics": [
     "Понять сложную техническую инструкцию к технике или программе на иностранном язы",
     "Подготовка презентаций на заказ для предпринимателей и студентов",
