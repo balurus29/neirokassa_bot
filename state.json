@@ -267,7 +267,13 @@
     "https://habr.com/ru/companies/studyai/articles/1124232/",
     "https://habr.com/ru/companies/codescoring/articles/1124206/",
     "https://habr.com/ru/articles/1124202/",
-    "https://habr.com/ru/articles/1124196/"
+    "https://habr.com/ru/articles/1124196/",
+    "https://habr.com/ru/articles/1123312/",
+    "https://habr.com/ru/companies/simbirsoft/articles/1123896/",
+    "https://habr.com/ru/articles/1124458/",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "https://habr.com/ru/articles/1124446/",
+    "https://habr.com/ru/articles/1124436/"
   ],
   "week_news": [
     "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -275,7 +281,6 @@
     "[Перевод] GPT-OSS в картинках"
   ],
   "recent_topics": [
-    "разобрать документ или PDF",
     "Промт для вежливого ответа на злой отзыв клиента без оправданий и агрессии",
     "Составить учебный план, чтобы за 3 месяца освоить новую профессию",
     "Каждый раз разный ответ на один и тот же вопрос — это баг или так задумано",
@@ -304,7 +309,8 @@
     "Тексты для рассылок и автоворонок интернет-магазинов",
     "Промт для продающего описания товара для маркетплейса по списку характеристик",
     "Почему нейросеть уверенно выдумывает ссылки и источники — и как это быстро ловит",
-    "Карточки товаров для продавцов маркетплейсов: тексты и инфографика с помощью ней"
+    "Карточки товаров для продавцов маркетплейсов: тексты и инфографика с помощью ней",
+    "Фраза «объясни на примере из жизни» делает сложное понятным"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -314,6 +320,6 @@
     "task": 10,
     "lifehack": 15,
     "top": 5,
-    "quick": 22
+    "quick": 23
   }
 }
