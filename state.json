@@ -273,7 +273,13 @@
     "https://habr.com/ru/articles/1124458/",
     "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "https://habr.com/ru/articles/1124446/",
-    "https://habr.com/ru/articles/1124436/"
+    "https://habr.com/ru/articles/1124436/",
+    "https://habr.com/ru/articles/1124732/",
+    "https://habr.com/ru/articles/1124868/",
+    "https://habr.com/ru/articles/1124890/",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "https://habr.com/ru/companies/gptunnel/articles/1124896/",
+    "https://habr.com/ru/companies/otus/articles/1124514/"
   ],
   "week_news": [
     "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -281,7 +287,6 @@
     "[Перевод] GPT-OSS в картинках"
   ],
   "recent_topics": [
-    "Каждый раз разный ответ на один и тот же вопрос — это баг или так задумано",
     "«Найди слабые места в этом аргументе» — проверка перед спором",
     "Конспект длинного видео или лекции: расшифровка + нейросеть = главное за 5 минут",
     "«Придумай 5 тем для поста по моей нише» — конец творческому ступору",
@@ -310,7 +315,8 @@
     "Карточки товаров для продавцов маркетплейсов: тексты и инфографика с помощью ней",
     "Фраза «объясни на примере из жизни» делает сложное понятным",
     "Режим «критик»: попроси нейросеть найти 5 слабых мест в её же ответе — и получи ",
-    "работу с таблицами"
+    "работу с таблицами",
+    "Напиши «сократи вдвое, сохрани смысл» — и любой текст станет читабельнее"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -320,6 +326,6 @@
     "task": 10,
     "lifehack": 16,
     "top": 6,
-    "quick": 23
+    "quick": 24
   }
 }
