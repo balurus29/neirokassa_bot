@@ -296,7 +296,13 @@
     "https://habr.com/ru/articles/1125556/",
     "https://habr.com/ru/articles/1125552/",
     "https://habr.com/ru/articles/1124916/",
-    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "https://habr.com/ru/articles/1125666/",
+    "https://habr.com/ru/articles/1125650/",
+    "https://habr.com/ru/articles/1125646/",
+    "https://habr.com/ru/articles/1125636/",
+    "https://habr.com/ru/articles/1122558/",
+    "https://habr.com/ru/articles/1125516/"
   ],
   "week_news": [
     "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -307,7 +313,6 @@
     "Битва протоколистов: 15 языковых моделей на одной планёрке"
   ],
   "recent_topics": [
-    "«Объясни ошибку на скриншоте и как её исправить»",
     "Промт «объясни дважды»: сначала как ребёнку, потом как специалисту",
     "Перевод идиом и шуток: где нейросети до сих пор проваливаются",
     "Автоматизировать рутину в таблицах без знания программирования: макрос по описан",
@@ -336,7 +341,8 @@
     "Ответить на конфликтное письмо коллеге спокойно и по делу",
     "Нейросеть ошибается в арифметике и подсчёте букв: откуда баг и как обойти",
     "«Перепиши вежливо, но твёрдо» — спасает в спорной переписке",
-    "Таблица вместо текста: как получать ответ сразу в виде таблицы и вставлять её в "
+    "Таблица вместо текста: как получать ответ сразу в виде таблицы и вставлять её в ",
+    "Попроси «дай 10 вариантов заголовка» и выбери лучший"
   ],
   "offer_index": 0,
   "topic_index": {
@@ -346,6 +352,6 @@
     "task": 11,
     "lifehack": 17,
     "top": 6,
-    "quick": 25
+    "quick": 26
   }
 }
